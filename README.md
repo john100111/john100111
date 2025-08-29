@@ -16,7 +16,7 @@
 
 ### ⏯️ What I’m Working On
 - 🎨 **Digital Art Experiments** — finding my style with TouchDesigner (and more).  
-- 🎶 **Music Production Tools** — separating my music library into stems via batch processing, sonic experiments, and more.  
+- 🎶 **Music Production Tools** — batch-separating my entire music library into stems, general sonic experiments, and more.  
 - 🗂️ **Knowledge Pipelines** — turning raw input into atomic notes.  
 
 ---
