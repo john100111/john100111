@@ -1,16 +1,25 @@
-## Hi there 👋
+## Hi, I'm John 👋
 
-<!--
-**john100111/john100111** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🌱 About Me
+- Wannabe developer with artsy leanings, building momentum one project at a time.  
+- Interested in digital art, personal knowledge management, AI, automation, and useful systems that scale.  
+- Always chasing the balance between structure and improvisation.  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Current Tools
+- **Languages:** Python (dabbling in more)  
+- **Workflows:** n8n, Obsidian
+- **Focus:** Lightweight automations, creative coding experiments  
+
+---
+
+### ⏯️ What I’m Working On
+- 🎨 **Digital Art Experiments** — finding my style with TouchDesigner (and more).  
+- 🎶 **Music Production Tools** — separating my music library into stems via batch processing, sonic experiments, and more.  
+- 🗂️ **Knowledge Pipelines** — turning raw input into atomic notes.  
+
+---
+
+### 🌀 Signature
+`100111` → the first six binary digits of the golden ratio.  
